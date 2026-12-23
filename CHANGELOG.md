@@ -23,6 +23,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/).
   bumps: `nokogiri` 1.19.7, `loofah` 2.25.3, `rails-html-sanitizer`
   1.7.2, `rack-test` 2.3.0, `minitest` 6.1.0, `prism` 2.1.0, `irb`
   1.19.0, `io-console` 0.9.5, `pkg-config` 1.6.7.
+- Updated `action_text-trix` to 2.1.21 (stored XSS, CSS injection and
+  sanitizer bypass fixes), `crass` to 1.0.10 (CSS sanitizer bypass;
+  GHSA-r354-rvfx-wqvc) and `rdoc` to 8.2.0 (GHSA-f2h7-gh53-jh39,
+  GHSA-r7hm-9qmr-qfh4); all flagged by bundler-audit.
 
 ### Fixed
 
